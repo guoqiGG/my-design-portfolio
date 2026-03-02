@@ -1,0 +1,29 @@
+# 技术设计
+
+## 技术栈
+
+- VUE3 + TypeScript + Vite + ElementPlus
+- Tailwind CSS
+- Vue Router（如果需要多页面）
+- Vue Transition（动画效果）
+
+## 项目结构
+
+src/
+  components/
+    Header.vue
+    Hero.vue
+    About.vue
+    Projects.vue
+    Contact.vue
+    Footer.vue
+  data/
+    projects.ts
+    skills.ts
+  App.vue
+  main.vue
+
+## 数据管理
+
+- 项目数据和技能数据存储在 TypeScript 文件中
+- 使用数组存储，方便后续添加和修改
